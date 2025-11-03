@@ -258,14 +258,6 @@ Contributions are welcome! Please follow these steps:
 
 ---
 
-## 📞 Support
-
-- **Issues**: [GitHub Issues](https://github.com/Rofiq02bae/web-pegawai/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/Rofiq02bae/web-pegawai/discussions)
-- **Email**: [Your Email Here]
-
----
-
 ## 📜 License
 
 This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
